@@ -1,16 +1,16 @@
 {
   "meta": {
-    "ultima_actualizacion_oficial": "2026-10-31",
-    "ultima_corrida_script": "2026-12-04T18:33:58+00:00",
-    "fuente_deuda": "IRC · Perfil Deuda Bruta GNC, corte 2026-10-31",
+    "ultima_actualizacion_oficial": "2026-09-30",
+    "ultima_corrida_script": "2026-12-06T18:24:37+00:00",
+    "fuente_deuda": "IRC · Perfil Deuda Bruta GNC, corte 2026-09-30",
     "nota": "Cifras en pesos colombianos (COP). Series y bases provienen de fuentes oficiales; ver campo 'fuente' por sección."
   },
   "deuda": {
-    "total_cop": 1200238998323650,
-    "interna_cop": 938779653257573,
-    "externa_cop": 261459345066077,
-    "fecha_corte": "2026-10-31",
-    "fuente": "IRC/Minhacienda · Perfil Deuda Bruta GNC octubre 2026"
+    "total_cop": 1185489152381899,
+    "interna_cop": 928299367461398,
+    "externa_cop": 257189784920501,
+    "fecha_corte": "2026-09-30",
+    "fuente": "IRC/Minhacienda · Perfil Deuda Bruta GNC septiembre 2026"
   },
   "tasas_crecimiento_anual": {
     "deuda_total_cop": 120000000000000,
@@ -25,15 +25,15 @@
     "poblacion": 53300000,
     "hogar_promedio": 2.9,
     "intereses_anuales_cop": 86000000000000,
-    "deuda_pib_pct": 62.2,
+    "deuda_pib_pct": 61.4,
     "tasa_banrep_pct": 12.25,
     "inflacion_anual_pct": 6.3,
     "inflacion_proy_2026_pct": 6.3,
     "bono_10y_pct": 13.2,
     "deficit_fiscal_2025_pct": 6.4,
     "deuda_externa_total_usd": 246801000000,
-    "trm_fallback": 3517.43,
-    "trm_fecha_fallback": "04/12/2026"
+    "trm_fallback": 3523.12,
+    "trm_fecha_fallback": "07/12/2026"
   },
   "calificaciones": {
     "sp": {
@@ -51,13 +51,13 @@
   },
   "contexto_gobierno": {
     "deuda_ago_2022_cop": 804000000000000,
-    "deuda_actual_cop": 1200238998323650,
-    "incremento_cop": 396238998323650,
-    "incremento_pct": 49,
+    "deuda_actual_cop": 1185489152381899,
+    "incremento_cop": 381489152381899,
+    "incremento_pct": 47,
     "periodo": "3,7 años"
   },
   "serie_deuda_pib": {
-    "fuente": "Saldos oficiales IRC/Minhacienda ÷ PIB nominal Banco Mundial (2001-2024, oficial). 2025: cierre reportado. 2026: oficial IRC (corte octubre 2026, PIB proyectado).",
+    "fuente": "Saldos oficiales IRC/Minhacienda ÷ PIB nominal Banco Mundial (2001-2024, oficial). 2025: cierre reportado. 2026: oficial IRC (corte septiembre 2026, PIB proyectado).",
     "metrica": "deuda bruta GNC como % del PIB nominal",
     "datos": [
       [2001, 38.1],
@@ -85,7 +85,7 @@
       [2023, 54.6],
       [2024, 59.9],
       [2025, 64.5],
-      [2026, 62.2]
+      [2026, 61.4]
     ]
   },
   "serie_coca": {
